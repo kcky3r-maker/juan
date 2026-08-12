@@ -1,0 +1,6 @@
+{
+  "name": "야외 수업 사진 GPS 경로 지도",
+  "description": "야외 수업 중 촬영한 사진의 GPS EXIF 정보를 추출하여 촬영 경로, 마커, 애니메이션 및 EXIF 데이터 내보내기를 제공하는 지도 웹 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
